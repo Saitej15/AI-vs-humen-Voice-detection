@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+.venv_312/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Large dataset files
+for-2sec.zip
+for-2seconds/
+
+# Gradio temp files
+.gradio/
+
+# IDE
+.vscode/
+
+# Model files (optional - comment out if you want to include them)
+# cnn_model.h5
+# svm_model.pkl
+
+# OS
+.DS_Store
+Thumbs.db
